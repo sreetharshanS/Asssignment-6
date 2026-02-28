@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Webpage</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <p id="text">This is the default paragraph text.</p>
+
+    <button onclick="changeContent()">Click Me</button>
+
+    <script>
+        let changed = false;
+
+        function changeContent() {
+            if (changed === false) {
+                document.getElementById("text").innerHTML = "Hello Students!";
+                document.body.style.backgroundColor = "lightblue";
+                changed = true;
+            } else {
+                document.getElementById("text").innerHTML = "This is the default paragraph text.";
+                document.body.style.backgroundColor = "white";
+                changed = false;
+            }
+        }
+    </script>
+
+</body>
+</html>
